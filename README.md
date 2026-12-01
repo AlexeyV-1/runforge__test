@@ -2,6 +2,12 @@
 
 Тестовое задание: дашборд запусков AI-агентов.
 
+
+## Деплой
+```bash
+ https://tiny-sorbet-8b7009.netlify.app
+ ```
+
 ## Стек
 - React + TypeScript
 - Vite
