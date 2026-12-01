@@ -1,0 +1,18 @@
+:root {
+  --bg: #faf7f2;
+  --navy: #0f1f3c;
+  --navy-light: #1d3557;
+  --text: #1c1c1c;
+  --border: #e3ded6;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: "Inter", "Segoe UI", Arial, sans-serif;
+}
