@@ -72,6 +72,6 @@ export function getRuns(shouldFail = false): Promise<Run[]> {
             } else {
                 resolve(MOCK_RUNS);
             }
-        }, 800);
+        }, 1500);
     });
 }

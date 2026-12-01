@@ -3,7 +3,7 @@
 Тестовое задание: дашборд запусков AI-агентов.
 
 ## Стек
-- React 18 + TypeScript
+- React + TypeScript
 - Vite
 - Vitest + React Testing Library (тесты)
 
